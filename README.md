@@ -1,0 +1,1 @@
+Minimal Next.js project for SIR Kerala Countdown (JS-only).
